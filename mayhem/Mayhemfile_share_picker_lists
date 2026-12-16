@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal-hyprland
+target: share_picker_lists
+
+cmds:
+  - cmd: /mayhem/share_picker_lists
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/share_picker_lists/testsuite

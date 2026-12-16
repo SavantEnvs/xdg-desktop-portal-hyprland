@@ -1,0 +1,15 @@
+# comment
+50:image/png:*.png
+50:text/x-csrc:*.c
+50:text/x-c++src:*.C:cs
+50:application/x-compressed-tar:*.tar.gz
+50:application/gzip:*.gz
+50:text/markdown:*.md
+50:text/x-makefile:Makefile
+10:text/x-readme:README*
+0:text/x-dropped:__NOGLOBS__
+\ application/x-gzip application/gzip
+\ application/x-compressed-tar application/gzip
+text/x-csrc text/plain
+\ image/png:image-x-generic
+\ a.tar.gz\ application/x-gzip\ application/gzip\ image/*\ 

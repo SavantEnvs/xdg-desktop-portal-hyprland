@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal-hyprland
+target: directory_sort
+
+cmds:
+  - cmd: /mayhem/directory_sort
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/directory_sort/testsuite

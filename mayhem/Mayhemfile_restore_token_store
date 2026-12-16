@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal-hyprland
+target: restore_token_store
+
+cmds:
+  - cmd: /mayhem/restore_token_store
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/restore_token_store/testsuite

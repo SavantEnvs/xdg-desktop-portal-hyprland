@@ -1,0 +1,11 @@
+project: savantenvs/xdg-desktop-portal-hyprland
+target: mime_database
+
+cmds:
+  - cmd: /mayhem/mime_database
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mime_database/testsuite

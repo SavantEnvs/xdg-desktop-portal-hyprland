@@ -1,0 +1,8 @@
+# comment
+XDG_DESKTOP_DIR="$HOME/Desktop"
+XDG_DOWNLOAD_DIR="/mnt/downloads"
+XDG_MUSIC_DIR="$HOME"
+  XDG_PICTURES_DIR="$HOME/My Pictures"
+XDG_VIDEOS_DIR=$HOME/Videos
+XDG_BOGUS="/x"
+XDG_TEMPLATES_DIR="$HOME/T\"q\\"
